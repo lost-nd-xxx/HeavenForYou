@@ -1,5 +1,5 @@
 charset,UTF-8
-file,.ukagaka/descript.txt868e1c4e5fbdeb9cfa091bd90ed9d6ecsize=322date=2012-12-21T00:00:00
+file,.ukagaka/descript.txtd76ccac8c4b5c6cc746e1bf0081a920bsize=363date=2012-12-21T00:00:00
 file,.ukagaka/icon.pngd1f37616a5edc5143b71c7e3d0c57604size=139430date=2012-12-21T00:00:00
 file,.ukagaka/preview/sakura.pngd273cb70bdf4e5bead115f49b0b72ff7size=139174date=2012-12-21T00:00:00
 file,delete.txt9964f5351dc91ce747554c90c2cf01bcsize=342date=2012-12-21T00:00:00
