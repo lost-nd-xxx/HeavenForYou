@@ -1,0 +1,12 @@
+charset,Shift_JIS
+name,‚ ‚È‚½‚Ì‚½‚ß‚Ìƒƒ“ƒ‹[ƒ€
+type,ghost
+sakura.name,‚é‚·‚Î‚ñ
+kero.name,‚Ø‚ñ‚Ø‚ñ‚®‚³
+sstp.allowunspecifiedsend,0
+icon,rusuban.ico
+shiori,yaya.dll
+craftman,lost_nd_xxx
+craftmanw,‚ë‚·‚¦‚ñ
+craftmanurl,https://lnx.flop.jp/
+homeurl,https://lnx.flop.jp/ukgk/ghost/heaven/

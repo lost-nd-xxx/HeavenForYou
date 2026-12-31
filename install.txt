@@ -1,0 +1,4 @@
+charset, Shift_JIS
+type,ghost
+name,‚ ‚È‚½‚Ì‚½‚ß‚Ìƒƒ“ƒ‹[ƒ€
+directory,HeavenForYou
