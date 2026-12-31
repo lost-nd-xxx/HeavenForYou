@@ -1,12 +1,12 @@
 //******************************************************************************
-// ‚ ‚â‚è‚è‚·EX@ƒS[ƒXƒgƒeƒ“ƒvƒŒ[ƒg
-// ƒƒjƒ…[ˆ—«‘
+// ã‚ã‚„ã‚Šã‚Šã™EXã€€ã‚´ãƒ¼ã‚¹ãƒˆãƒ†ãƒ³ãƒ—ãƒ¬ãƒ¼ãƒˆ
+// ãƒ¡ãƒ‹ãƒ¥ãƒ¼å‡¦ç†è¾æ›¸
 //******************************************************************************
 
-//REV.20121018-1F—ƒƒjƒ…[’Ç‰ÁA—İ’è‚Éd—l•ÏX
+//REV.20121018-1ï¼šï¼ ãƒ¡ãƒ‹ãƒ¥ãƒ¼è¿½åŠ ã€ï¼ è¨­å®šã«ä»•æ§˜å¤‰æ›´
 
 //------------------------------------------------------------------------------
-//ƒƒCƒ“ƒƒjƒ…[“WŠJ
+//ãƒ¡ã‚¤ãƒ³ãƒ¡ãƒ‹ãƒ¥ãƒ¼å±•é–‹
 //------------------------------------------------------------------------------
 OnMenu
 {
@@ -14,42 +14,42 @@ OnMenu
 	--
 	OnConfigClose
 	--
-	ConfigComment = 'á€–Ú‚ğƒNƒŠƒbƒN‚Å•ÏX‚Å‚«‚Ü‚·â'
+	ConfigComment = 'â‰ªé …ç›®ã‚’ã‚¯ãƒªãƒƒã‚¯ã§å¤‰æ›´ã§ãã¾ã™â‰«'
 	--
 	if ( small_menu_flag == 1 )
 	{
 		"\_q%(MenuTalk)\n\n[half]/
-		\_a[Menu_AITALK]%(š)‚È‚É‚©˜b‚µ‚Ä\_a\n"
+		\_a[Menu_AITALK]%(â˜…)ãªã«ã‹è©±ã—ã¦\_a\n"
 		--
 		if STRLEN(SHIORI3FW.LastAITalk) > 0 {
-			"\_a[Menu_LASTTALK]%(š)‚³‚Á‚«‚Ì˜b‚ğ\_a\n"
+			"\_a[Menu_LASTTALK]%(â˜…)ã•ã£ãã®è©±ã‚’\_a\n"
 		}
 		else{
-			"\f[strike,true]%(š)‚³‚Á‚«‚Ì˜b‚ğ\f[strike,default]\n"
+			"\f[strike,true]%(â˜…)ã•ã£ãã®è©±ã‚’\f[strike,default]\n"
 		}
 		--
 		CallColorNameGacha
 		--
-		"\n\n[half]\_a[OnConfigMenu]%(š)Šeíè‘±‚«\_a\n\n[half]/
+		"\n\n[half]\_a[OnConfigMenu]%(â˜…)å„ç¨®æ‰‹ç¶šã\_a\n\n[half]/
 		\__q[script:\e][close]\__q/
 		\_q"
 	}
 	else
 	{
-		"\_q\n\\\\\\\\\\\\\\\\\\\\\\\\\n/
-		%(MenuItemHalf( '‚È‚É‚©˜b‚µ‚Ä' , 'Menu_AITALK' ))"
+		"\_q\nâ€•â€•â€•â€•â€•â€•â€•â€•â€•â€•â€•â€•â€•â€•â€•â€•â€•â€•â€•â€•â€•â€•â€•â€•\n/
+		%(MenuItemHalf( 'ãªã«ã‹è©±ã—ã¦' , 'Menu_AITALK' ))"
 		--
 		if STRLEN(SHIORI3FW.LastAITalk) > 0 {
-			"%(MenuItemHalf( '‚³‚Á‚«‚Ì˜b‚ğ' , 'Menu_LASTTALK' ))\n\n[half]"
+			"%(MenuItemHalf( 'ã•ã£ãã®è©±ã‚’' , 'Menu_LASTTALK' ))\n\n[half]"
 		}
 		else{
-			"\f[strike,true]%(š)‚³‚Á‚«‚Ì˜b‚ğ\f[strike,default]\n\n[half]"
+			"\f[strike,true]%(â˜…)ã•ã£ãã®è©±ã‚’\f[strike,default]\n\n[half]"
 		}
 		--
 		CallColorNameGacha
 		--
 		"\_l[0,0]\n\n\n\n\n\n\n\n[half]/
-		%(MenuItemFull( 'Šeíè‘±‚«' , 'OnConfigMenu' ))\n\n[half]/
+		%(MenuItemFull( 'å„ç¨®æ‰‹ç¶šã' , 'OnConfigMenu' ))\n\n[half]/
 		\__q[script:\e]%(ARRANGETEXT( '[close]' , 48 , 'right' ))\__q/
 		\_q\_l[0,0]%(MenuTalk)"
 	}
@@ -57,20 +57,20 @@ OnMenu
 
 
 
-//ƒKƒ`ƒƒ
+//ã‚¬ãƒãƒ£
 CallColorNameGacha{
 	if ( small_menu_flag == 1 ){
-		"\_a[ColorNameGachaMain]%(š)ƒKƒ`ƒƒ‚Å—V‚Ô\_a"
+		"\_a[ColorNameGachaMain]%(â˜…)ã‚¬ãƒãƒ£ã§éŠã¶\_a"
 	}
 	else{
-		"%(MenuItemHalf( 'ƒKƒ`ƒƒ‚Å—V‚Ô' , 'ColorNameGachaMain' ))"
+		"%(MenuItemHalf( 'ã‚¬ãƒãƒ£ã§éŠã¶' , 'ColorNameGachaMain' ))"
 	}
 }
 
 
 
 //------------------------------------------------------------------------------
-//İ’èƒƒjƒ…[“WŠJ
+//è¨­å®šãƒ¡ãƒ‹ãƒ¥ãƒ¼å±•é–‹
 //------------------------------------------------------------------------------
 
 OnConfigMenu
@@ -81,7 +81,7 @@ OnConfigMenu
 	{
 		"\b[2]\_q"
 		--
-		//ƒRƒƒ“ƒg—p•Ï”‚É‰½‚©“ü‚Á‚Ä‚¢‚½‚ç•\¦
+		//ã‚³ãƒ¡ãƒ³ãƒˆç”¨å¤‰æ•°ã«ä½•ã‹å…¥ã£ã¦ã„ãŸã‚‰è¡¨ç¤º
 		if ( ISVAR('ConfigComment') != 0 )
 		{
 			ConfigComment
@@ -89,35 +89,35 @@ OnConfigMenu
 		}
 		--
 		"\n\n[half]/
-		%(š)ƒg[ƒNƒCƒ“ƒ^[ƒoƒ‹\n/
+		%(â˜…)ãƒˆãƒ¼ã‚¯ã‚¤ãƒ³ã‚¿ãƒ¼ãƒãƒ«\n/
 		%(NowTalkIntarvalShow)\n\n[half]/
-		%(š)ƒ†[ƒUŒÄÌ\n/
-		\_a[Menu_TELLNAME]–¼‘O: %(ƒ†[ƒU–¼‘O)\_a / %(NowKeisyoShow)\n\n[half]/
-		%(š)‚é‚·‚Î‚ñˆêlÌ\n/
-		\_a[Menu_RusubanPronoun]%(‚é‚·‚Î‚ñˆêlÌ)\_a\n\n[half]/
-		%(š)ƒƒjƒ…[‘•ü\n/
+		%(â˜…)ãƒ¦ãƒ¼ã‚¶å‘¼ç§°\n/
+		\_a[Menu_TELLNAME]åå‰: %(ãƒ¦ãƒ¼ã‚¶åå‰)\_a / %(NowKeisyoShow)\n\n[half]/
+		%(â˜…)ã‚‹ã™ã°ã‚“ä¸€äººç§°\n/
+		\_a[Menu_RusubanPronoun]%(ã‚‹ã™ã°ã‚“ä¸€äººç§°)\_a\n\n[half]/
+		%(â˜…)ãƒ¡ãƒ‹ãƒ¥ãƒ¼è£…é£¾\n/
 		\_a[Menu_SmallMenuSelect]%(SmallMenuFlagShow)\_a\n\n[half]/
 		\__q[OnMenu][back]\__q\__q[OnConfigClose][close]\__q\_q"
 
 	}
 	else
 	{
-		"\_q\n\\\\\\\\\\\\\\\\\\\\\\\\\n/
-		%(MenuItemHalf( 'ƒg[ƒNƒCƒ“ƒ^[ƒoƒ‹' ,,,0))/
+		"\_q\nâ€•â€•â€•â€•â€•â€•â€•â€•â€•â€•â€•â€•â€•â€•â€•â€•â€•â€•â€•â€•â€•â€•â€•â€•\n/
+		%(MenuItemHalf( 'ãƒˆãƒ¼ã‚¯ã‚¤ãƒ³ã‚¿ãƒ¼ãƒãƒ«' ,,,0))/
 		%(NowTalkIntarvalShow)\n\n[half]/
-		%(MenuItemHalf( 'ƒ†[ƒUŒÄÌ' ,,,0))"
+		%(MenuItemHalf( 'ãƒ¦ãƒ¼ã‚¶å‘¼ç§°' ,,,0))"
 		--
-		"\_a[Menu_TELLNAME]–¼‘O: %(ƒ†[ƒU–¼‘O)\_a\n/
+		"\_a[Menu_TELLNAME]åå‰: %(ãƒ¦ãƒ¼ã‚¶åå‰)\_a\n/
 		%(MenuItemHalf( '' ,,2,0))%(NowKeisyoShow)\n\n[half]"
 		--
-		"%(MenuItemHalf( '‚é‚·‚Î‚ñ‚ÌˆêlÌ' ,,,0))/
-		%(MenuItemHalf( ‚é‚·‚Î‚ñˆêlÌ , 'Menu_RusubanPronoun' , 0 , 1 ))\n\n[half]/
-		%(MenuItemHalf( 'ƒƒjƒ…[‘•ü' ,,,0))/
+		"%(MenuItemHalf( 'ã‚‹ã™ã°ã‚“ã®ä¸€äººç§°' ,,,0))/
+		%(MenuItemHalf( ã‚‹ã™ã°ã‚“ä¸€äººç§° , 'Menu_RusubanPronoun' , 0 , 1 ))\n\n[half]/
+		%(MenuItemHalf( 'ãƒ¡ãƒ‹ãƒ¥ãƒ¼è£…é£¾' ,,,0))/
 		\_a[Menu_SmallMenuSelect]%(SmallMenuFlagShow)\_a\n\n[half]/
 		\__q[OnMenu]%(ARRANGETEXT( '[back]' , 24 ))\__q\__q[OnConfigClose]%(ARRANGETEXT( '[close]' , 24 , 'right' ))\__q/
 		\_q\_l[0,0]"
 		--
-		//ƒRƒƒ“ƒg—p•Ï”‚É‰½‚©“ü‚Á‚Ä‚¢‚½‚ç•\¦
+		//ã‚³ãƒ¡ãƒ³ãƒˆç”¨å¤‰æ•°ã«ä½•ã‹å…¥ã£ã¦ã„ãŸã‚‰è¡¨ç¤º
 		if ( ISVAR('ConfigComment') != 0 )
 		{
 			ConfigComment
@@ -128,56 +128,56 @@ OnConfigMenu
 
 OnConfigClose
 {
-	if ( ISVAR('ƒ†[ƒU[“ü—Í’†') == 1 )
+	if ( ISVAR('ãƒ¦ãƒ¼ã‚¶ãƒ¼å…¥åŠ›ä¸­') == 1 )
 	{
 		'\![close,inputbox,__SYSTEM_ALL_INPUT__]'
-		ERASEVAR('ƒ†[ƒU[“ü—Í’†')
+		ERASEVAR('ãƒ¦ãƒ¼ã‚¶ãƒ¼å…¥åŠ›ä¸­')
 	}
 }
 
 
 
 //******************************************************************************
-//Še€–Ú‚Ìˆ—“à—e
+//å„é …ç›®ã®å‡¦ç†å†…å®¹
 //******************************************************************************
 
-//---- ƒƒCƒ“ƒƒjƒ…[‚Ìã‚Ì‚Ğ‚Æ‚±‚Æ
+//---- ãƒ¡ã‚¤ãƒ³ãƒ¡ãƒ‹ãƒ¥ãƒ¼ã®ä¸Šã®ã²ã¨ã“ã¨
 MenuTalk
 {
-	"\s[6]‚İ‚á```‚ñB"
-	"\s[6]‚İ‚ã```‚ñB"
-	"\s[6]‚İ‚å```‚ñB"
-	"\s[0]‚¨‚È‚©‚·‚¢‚Ä‚È‚¢H"
-	"\s[0]‚Ì‚Ç‚©‚í‚¢‚Ä‚È‚¢H"
-	"\s[0]‚Ë‚Ş‚­‚È‚¢H"
-	"\s[0]ƒgƒCƒŒ‚És‚­‚ÌA–Y‚ê‚¿‚á‚¾‚ß‚¾‚æB"
-	"\s[0]‚ ‚Â‚­‚È‚¢H"
-	"\s[0]‚³‚Ş‚­‚È‚¢H"
+	"\s[6]ã¿ã‚ƒï½ï½ï½ã‚“ã€‚"
+	"\s[6]ã¿ã‚…ï½ï½ï½ã‚“ã€‚"
+	"\s[6]ã¿ã‚‡ï½ï½ï½ã‚“ã€‚"
+	"\s[0]ãŠãªã‹ã™ã„ã¦ãªã„ï¼Ÿ"
+	"\s[0]ã®ã©ã‹ã‚ã„ã¦ãªã„ï¼Ÿ"
+	"\s[0]ã­ã‚€ããªã„ï¼Ÿ"
+	"\s[0]ãƒˆã‚¤ãƒ¬ã«è¡Œãã®ã€å¿˜ã‚Œã¡ã‚ƒã ã‚ã ã‚ˆã€‚"
+	"\s[0]ã‚ã¤ããªã„ï¼Ÿ"
+	"\s[0]ã•ã‚€ããªã„ï¼Ÿ"
 }
 
 
 
-//---- ‰½‚©˜b‚µ‚Ä
+//---- ä½•ã‹è©±ã—ã¦
 Menu_AITALK
 {
-	˜b‚·‘O’u‚«
+	è©±ã™å‰ç½®ã
 	--
-	//---- –¾¦“I‚ÉAIƒg[ƒNŠJn‚ğw¦
+	//---- æ˜ç¤ºçš„ã«AIãƒˆãƒ¼ã‚¯é–‹å§‹ã‚’æŒ‡ç¤º
 	"\x\![raise,OnAITalk]"
 }
 
-˜b‚·‘O’u‚«
+è©±ã™å‰ç½®ã
 {
-	"\0\s[9]%(ANY('‚¦‚¦‚Á‚Æ,‚¦‚Á‚Æ,‚¤‚¤‚ñ‚Æ'))%(ANY('‚Ë,‚Ë,‚Ë‚¦'))c\w5c\w5B"
-	"\0\s[9]%(ANY('‰½‚©H\w9@,'))%(ANY('‰½‚©A‚Á‚Ä‚¢‚¤‚Æ,‰½‚©A‚Ë‚¦,‰½‚©A‚©‚ ,‰½‚©'))c\w5c\w5B"
+	"\0\s[9]%(ANY('ãˆãˆã£ã¨,ãˆã£ã¨,ã†ã†ã‚“ã¨'))%(ANY('ã­,ã­,ã­ãˆ'))â€¦\w5â€¦\w5ã€‚"
+	"\0\s[9]%(ANY('ä½•ã‹ï¼Ÿ\w9ã€€,'))%(ANY('ä½•ã‹ã€ã£ã¦ã„ã†ã¨,ä½•ã‹ã€ã­ãˆ,ä½•ã‹ã€ã‹ã‚,ä½•ã‹'))â€¦\w5â€¦\w5ã€‚"
 }
 
 
 
-//---- ‚³‚Á‚«‚Ì˜b‚Í
+//---- ã•ã£ãã®è©±ã¯
 Menu_LASTTALK
 {
-	//‘O‚Ìƒg[ƒN‚É‚È‚É‚©‚ ‚é(•¶š—ñ‚Ì’·‚³‚ª0‚Å‚Í‚È‚¢j‚Í‚»‚ê‚ğ’‚é
+	//å‰ã®ãƒˆãƒ¼ã‚¯ã«ãªã«ã‹ã‚ã‚‹(ï¼æ–‡å­—åˆ—ã®é•·ã•ãŒ0ã§ã¯ãªã„ï¼‰æ™‚ã¯ãã‚Œã‚’å–‹ã‚‹
 	if ( STRLEN('SHIORI3FW.LastAITalk') > 0 )
 	{
 		SHIORI3FW.LastAITalk
@@ -185,21 +185,21 @@ Menu_LASTTALK
 	else
 	{
 		<<"
-		‚é‚TF‚²‚ß‚ñAv‚¢o‚¹‚È‚¢‚âB\x\![raise,OnMenu]
+		ã‚‹ï¼•ï¼šã”ã‚ã‚“ã€æ€ã„å‡ºã›ãªã„ã‚„ã€‚\x\![raise,OnMenu]
 		">>
 	}
 }
 
 
 
-//---- ƒg[ƒN•p“x‚Ì’²® ----
+//---- ãƒˆãƒ¼ã‚¯é »åº¦ã®èª¿æ•´ ----
 NowTalkIntarvalShow
 {
 	_s = HAN2ZEN( aitalkinterval / 60 )
-	_s = _s + '•ª‚²‚Æ'
-	if ( _s == '‚O•ª‚²‚Æ' )
+	_s = _s + 'åˆ†ã”ã¨'
+	if ( _s == 'ï¼åˆ†ã”ã¨' )
 	{
-		_s = '’¾–Ù’†'
+		_s = 'æ²ˆé»™ä¸­'
 	}
 	
 	if ( small_menu_flag != 1 )
@@ -215,18 +215,18 @@ MenuTalkInterval
 	OnConfigClose
 	--
 	_ti_old = aitalkinterval / 60
-	ƒ†[ƒU[“ü—Í’† = 'OnMenuTalkIntervalSet'
+	ãƒ¦ãƒ¼ã‚¶ãƒ¼å…¥åŠ›ä¸­ = 'OnMenuTalkIntervalSet'
 	
-	//•’Ê‚É•\¦
-	"\![open,sliderinput,OnMenuTalkIntervalSet,-1,%(_ti_old),0,10]\0\_qá”­˜b‚ÌŠÔŠu‚ğİ’è‚µ‚Ä‚­‚¾‚³‚¢â\ná”š‚Ì’PˆÊ‚Í•ª‚Å‚·â\náƒ[ƒ‚Å©“®”­˜b‚µ‚Ü‚¹‚ñâ\_q"
+	//æ™®é€šã«è¡¨ç¤º
+	"\![open,sliderinput,OnMenuTalkIntervalSet,-1,%(_ti_old),0,10]\0\_qâ‰ªç™ºè©±ã®é–“éš”ã‚’è¨­å®šã—ã¦ãã ã•ã„â‰«\nâ‰ªæ•°å­—ã®å˜ä½ã¯åˆ†ã§ã™â‰«\nâ‰ªã‚¼ãƒ­ã§è‡ªå‹•ç™ºè©±ã—ã¾ã›ã‚“â‰«\_q"
 	--
-	//ƒoƒ‹[ƒ“‚ª•Â‚¶‚ç‚ê‚½‚çƒRƒƒ“ƒg‚ğ•Ï”‚É‚Ô‚¿‚±‚İ‚Â‚ÂƒRƒ“ƒtƒBƒOƒƒjƒ…[‚É–ß‚é
+	//ãƒãƒ«ãƒ¼ãƒ³ãŒé–‰ã˜ã‚‰ã‚ŒãŸã‚‰ã‚³ãƒ¡ãƒ³ãƒˆã‚’å¤‰æ•°ã«ã¶ã¡ã“ã¿ã¤ã¤ã‚³ãƒ³ãƒ•ã‚£ã‚°ãƒ¡ãƒ‹ãƒ¥ãƒ¼ã«æˆ»ã‚‹
 	"\x\![raise,OnMenuTalkIntervalSetCancel]"
 }
 
 OnMenuTalkIntervalSetCancel
 {
-	ConfigComment = 'á”­˜b•p“x‚Ì’²®‚ªƒLƒƒƒ“ƒZƒ‹‚³‚ê‚Ü‚µ‚½â'
+	ConfigComment = 'â‰ªç™ºè©±é »åº¦ã®èª¿æ•´ãŒã‚­ãƒ£ãƒ³ã‚»ãƒ«ã•ã‚Œã¾ã—ãŸâ‰«'
 	OnConfigClose
 	--
 	OnConfigMenu
@@ -236,7 +236,7 @@ OnMenuTalkIntervalSet
 {
 	aitalkinterval = reference[0] * 60
 	ConfigComment = TalkIntervalSetComment
-	ERASEVAR('ƒ†[ƒU[“ü—Í’†')
+	ERASEVAR('ãƒ¦ãƒ¼ã‚¶ãƒ¼å…¥åŠ›ä¸­')
 	
 	OnConfigMenu
 }
@@ -246,31 +246,31 @@ TalkIntervalSetComment
 	_ti = aitalkinterval / 60
 	if aitalkinterval == 0
 	{
-	'á©”­“I‚É˜b‚µ‚Ü‚¹‚ñâ'
+	'â‰ªè‡ªç™ºçš„ã«è©±ã—ã¾ã›ã‚“â‰«'
 	}
 	else
 	{
-	"á%(_ti)•ª‚²‚Æ‚É”­˜b‚µ‚Ü‚·â"
+	"â‰ª%(_ti)åˆ†ã”ã¨ã«ç™ºè©±ã—ã¾ã™â‰«"
 	}
 }
 
 
 
-//---- –¼‘OŠo‚¦‚Ä ----
+//---- åå‰è¦šãˆã¦ ----
 Menu_TELLNAME
 {
 	OnConfigClose
 	--
-	ƒ†[ƒU[“ü—Í’† = 'OnUserNameSet'
-	ConfigComment = 'á–¼‘O‚ğİ’è‚µ‚Ä‚­‚¾‚³‚¢â'
-	"\![open,inputbox,OnUserNameSet,-1,%(ƒ†[ƒU–¼‘O)]"
+	ãƒ¦ãƒ¼ã‚¶ãƒ¼å…¥åŠ›ä¸­ = 'OnUserNameSet'
+	ConfigComment = 'â‰ªåå‰ã‚’è¨­å®šã—ã¦ãã ã•ã„â‰«'
+	"\![open,inputbox,OnUserNameSet,-1,%(ãƒ¦ãƒ¼ã‚¶åå‰)]"
 	--
 	OnConfigMenu
 }
 
 OnUserNameSetCancel
 {
-	ConfigComment = 'á–¼‘O‚Ìİ’è‚ªƒLƒƒƒ“ƒZƒ‹‚³‚ê‚Ü‚µ‚½â'
+	ConfigComment = 'â‰ªåå‰ã®è¨­å®šãŒã‚­ãƒ£ãƒ³ã‚»ãƒ«ã•ã‚Œã¾ã—ãŸâ‰«'
 	OnConfigClose
 	--
 	OnConfigMenu
@@ -278,38 +278,38 @@ OnUserNameSetCancel
 
 OnUserNameSet
 {
-	ƒ†[ƒU–¼‘O = ‚³‚­‚çƒXƒNƒŠƒvƒg–³Œø‰»(reference[0])
+	ãƒ¦ãƒ¼ã‚¶åå‰ = ã•ãã‚‰ã‚¹ã‚¯ãƒªãƒ—ãƒˆç„¡åŠ¹åŒ–(reference[0])
 	
-	if ( STRLEN(ƒ†[ƒU–¼‘O) > 0 )
+	if ( STRLEN(ãƒ¦ãƒ¼ã‚¶åå‰) > 0 )
 	{
-		username = ƒ†[ƒU–¼‘O + ƒ†[ƒUİ’èŒhÌ
-		ConfigComment = "á–¼‘O‚ğu%(username)v‚Öİ’è‚µ‚Ü‚µ‚½â"
+		username = ãƒ¦ãƒ¼ã‚¶åå‰ + ãƒ¦ãƒ¼ã‚¶è¨­å®šæ•¬ç§°
+		ConfigComment = "â‰ªåå‰ã‚’ã€Œ%(username)ã€ã¸è¨­å®šã—ã¾ã—ãŸâ‰«"
 		OnConfigMenu
 	}
 	else
 	{
-		ƒ†[ƒU–¼‘O = –¼‘O“ü—Í‰Šú
-		username = ƒ†[ƒU–¼‘O + ƒ†[ƒUİ’èŒhÌ
-		ConfigComment = "á–¼‘O‚ğu%(username)v‚Öİ’è‚µ‚Ü‚µ‚½â"
+		ãƒ¦ãƒ¼ã‚¶åå‰ = åå‰å…¥åŠ›åˆæœŸ
+		username = ãƒ¦ãƒ¼ã‚¶åå‰ + ãƒ¦ãƒ¼ã‚¶è¨­å®šæ•¬ç§°
+		ConfigComment = "â‰ªåå‰ã‚’ã€Œ%(username)ã€ã¸è¨­å®šã—ã¾ã—ãŸâ‰«"
 		OnConfigMenu
 	}
 	
-	ERASEVAR('ƒ†[ƒU[“ü—Í’†')
+	ERASEVAR('ãƒ¦ãƒ¼ã‚¶ãƒ¼å…¥åŠ›ä¸­')
 }
 
 
 
-//---- –¼‘OŒhÌİ’è ----
+//---- åå‰æ•¬ç§°è¨­å®š ----
 
 NowKeisyoShow
 {
-	if ( STRLEN(ƒ†[ƒUİ’èŒhÌ) > 0 )
+	if ( STRLEN(ãƒ¦ãƒ¼ã‚¶è¨­å®šæ•¬ç§°) > 0 )
 	{
-		"\_a[Menu_TELLKeisyo]ŒhÌ: %(ƒ†[ƒUİ’èŒhÌ)\_a"
+		"\_a[Menu_TELLKeisyo]æ•¬ç§°: %(ãƒ¦ãƒ¼ã‚¶è¨­å®šæ•¬ç§°)\_a"
 	}
 	else
 	{
-		"\_a[Menu_TELLKeisyo]ŒhÌ: –³‚µ\_a"
+		"\_a[Menu_TELLKeisyo]æ•¬ç§°: ç„¡ã—\_a"
 	}
 }
 
@@ -317,16 +317,16 @@ Menu_TELLKeisyo
 {
 	OnConfigClose
 	--
-	ƒ†[ƒU[“ü—Í’† = 'OnKeisyoSet'
-	ConfigComment = 'áŒhÌ‚ª•s—v‚Èê‡‚Í‹ó—“‚ÅŒˆ’è‚µ‚Ä‚­‚¾‚³‚¢â'
-	"\![open,inputbox,OnKeisyoSet,-1,%(ƒ†[ƒUİ’èŒhÌ)]"
+	ãƒ¦ãƒ¼ã‚¶ãƒ¼å…¥åŠ›ä¸­ = 'OnKeisyoSet'
+	ConfigComment = 'â‰ªæ•¬ç§°ãŒä¸è¦ãªå ´åˆã¯ç©ºæ¬„ã§æ±ºå®šã—ã¦ãã ã•ã„â‰«'
+	"\![open,inputbox,OnKeisyoSet,-1,%(ãƒ¦ãƒ¼ã‚¶è¨­å®šæ•¬ç§°)]"
 	--
 	OnConfigMenu
 }
 
 OnKeisyoSetCancel
 {
-	ConfigComment = 'áŒhÌ‚Ìİ’è‚ªƒLƒƒƒ“ƒZƒ‹‚³‚ê‚Ü‚µ‚½â'
+	ConfigComment = 'â‰ªæ•¬ç§°ã®è¨­å®šãŒã‚­ãƒ£ãƒ³ã‚»ãƒ«ã•ã‚Œã¾ã—ãŸâ‰«'
 	OnConfigClose
 	--
 	OnConfigMenu
@@ -334,41 +334,41 @@ OnKeisyoSetCancel
 
 OnKeisyoSet
 {
-	ƒ†[ƒUİ’èŒhÌ = ‚³‚­‚çƒXƒNƒŠƒvƒg–³Œø‰»(reference[0])
-	username = ƒ†[ƒU–¼‘O + ƒ†[ƒUİ’èŒhÌ
+	ãƒ¦ãƒ¼ã‚¶è¨­å®šæ•¬ç§° = ã•ãã‚‰ã‚¹ã‚¯ãƒªãƒ—ãƒˆç„¡åŠ¹åŒ–(reference[0])
+	username = ãƒ¦ãƒ¼ã‚¶åå‰ + ãƒ¦ãƒ¼ã‚¶è¨­å®šæ•¬ç§°
 	
-	if ( STRLEN(ƒ†[ƒUİ’èŒhÌ) > 0 )
+	if ( STRLEN(ãƒ¦ãƒ¼ã‚¶è¨­å®šæ•¬ç§°) > 0 )
 	{
-		ConfigComment = "áŒhÌ‚ğu%(ƒ†[ƒUİ’èŒhÌ)v‚Öİ’è‚µ‚Ü‚µ‚½â"
+		ConfigComment = "â‰ªæ•¬ç§°ã‚’ã€Œ%(ãƒ¦ãƒ¼ã‚¶è¨­å®šæ•¬ç§°)ã€ã¸è¨­å®šã—ã¾ã—ãŸâ‰«"
 	}
 	else
 	{
-		ConfigComment = "áŒhÌ‚ğ–³‚µ‚Öİ’è‚µ‚Ü‚µ‚½â"
+		ConfigComment = "â‰ªæ•¬ç§°ã‚’ç„¡ã—ã¸è¨­å®šã—ã¾ã—ãŸâ‰«"
 	}
 	
-	ERASEVAR('ƒ†[ƒU[“ü—Í’†')
+	ERASEVAR('ãƒ¦ãƒ¼ã‚¶ãƒ¼å…¥åŠ›ä¸­')
 	
 	OnConfigMenu
 }
 
 
 
-//---- ‚é‚·‚Î‚ñ‚ÌˆêlÌİ’è ----
+//---- ã‚‹ã™ã°ã‚“ã®ä¸€äººç§°è¨­å®š ----
 
 Menu_RusubanPronoun
 {
 	OnConfigClose
 	--
-	ƒ†[ƒU[“ü—Í’† = 'OnRusubanPronoun'
-	ConfigComment = 'á‚é‚·‚Î‚ñ‚Ég‚Á‚Ä—~‚µ‚¢ˆêlÌ‚ğ“ü—Í‚µ‚Ä‚­‚¾‚³‚¢â'
-	"\![open,inputbox,OnRusubanPronounSet,-1,%(‚é‚·‚Î‚ñˆêlÌ)]"
+	ãƒ¦ãƒ¼ã‚¶ãƒ¼å…¥åŠ›ä¸­ = 'OnRusubanPronoun'
+	ConfigComment = 'â‰ªã‚‹ã™ã°ã‚“ã«ä½¿ã£ã¦æ¬²ã—ã„ä¸€äººç§°ã‚’å…¥åŠ›ã—ã¦ãã ã•ã„â‰«'
+	"\![open,inputbox,OnRusubanPronounSet,-1,%(ã‚‹ã™ã°ã‚“ä¸€äººç§°)]"
 	--
 	OnConfigMenu
 }
 
 OnRusubanPronounSetCancel
 {
-	ConfigComment = 'á‚é‚·‚Î‚ñˆêlÌ‚Ìİ’è‚ªƒLƒƒƒ“ƒZƒ‹‚³‚ê‚Ü‚µ‚½â'
+	ConfigComment = 'â‰ªã‚‹ã™ã°ã‚“ä¸€äººç§°ã®è¨­å®šãŒã‚­ãƒ£ãƒ³ã‚»ãƒ«ã•ã‚Œã¾ã—ãŸâ‰«'
 	OnConfigClose
 	--
 	OnConfigMenu
@@ -376,25 +376,25 @@ OnRusubanPronounSetCancel
 
 OnRusubanPronounSet
 {
-	‚é‚·‚Î‚ñˆêlÌ = ‚³‚­‚çƒXƒNƒŠƒvƒg–³Œø‰»(reference[0])
+	ã‚‹ã™ã°ã‚“ä¸€äººç§° = ã•ãã‚‰ã‚¹ã‚¯ãƒªãƒ—ãƒˆç„¡åŠ¹åŒ–(reference[0])
 	
-	if ( STRLEN(‚é‚·‚Î‚ñˆêlÌ) > 0 )
+	if ( STRLEN(ã‚‹ã™ã°ã‚“ä¸€äººç§°) > 0 )
 	{
-		ConfigComment = "á‚é‚·‚Î‚ñˆêlÌ‚ğu%(‚é‚·‚Î‚ñˆêlÌ)v‚Öİ’è‚µ‚Ü‚µ‚½â"
+		ConfigComment = "â‰ªã‚‹ã™ã°ã‚“ä¸€äººç§°ã‚’ã€Œ%(ã‚‹ã™ã°ã‚“ä¸€äººç§°)ã€ã¸è¨­å®šã—ã¾ã—ãŸâ‰«"
 	}
 	else
 	{
-		ConfigComment = "á‚é‚·‚Î‚ñˆêlÌ‚ğu‚ ‚½‚µv‚Ö–ß‚µ‚Ü‚µ‚½â"
+		ConfigComment = "â‰ªã‚‹ã™ã°ã‚“ä¸€äººç§°ã‚’ã€Œã‚ãŸã—ã€ã¸æˆ»ã—ã¾ã—ãŸâ‰«"
 	}
 	
-	ERASEVAR('ƒ†[ƒU[“ü—Í’†')
+	ERASEVAR('ãƒ¦ãƒ¼ã‚¶ãƒ¼å…¥åŠ›ä¸­')
 	
 	OnConfigMenu
 }
 
 
 
-//---- ƒXƒ‚[ƒ‹ƒƒjƒ…[ƒtƒ‰ƒO
+//---- ã‚¹ãƒ¢ãƒ¼ãƒ«ãƒ¡ãƒ‹ãƒ¥ãƒ¼ãƒ•ãƒ©ã‚°
 
 SmallMenuFlagShow
 {
@@ -408,11 +408,11 @@ SmallMenuFlagShow
 	--
 	if ( small_menu_flag == 1 )
 	{
-		"­‚È‚ß"
+		"å°‘ãªã‚"
 	}
 	else
 	{
-		"%(ARRANGETEXT('’Êí',24,'left'))"
+		"%(ARRANGETEXT('é€šå¸¸',24,'left'))"
 	}
 }
 
@@ -421,12 +421,12 @@ Menu_SmallMenuSelect
 	if ( small_menu_flag == 1 )
 	{
 		small_menu_flag = 0
-		ConfigComment = "áƒƒjƒ…[‘•ü‚ğ’Êí‚É‚µ‚Ü‚µ‚½â"
+		ConfigComment = "â‰ªãƒ¡ãƒ‹ãƒ¥ãƒ¼è£…é£¾ã‚’é€šå¸¸ã«ã—ã¾ã—ãŸâ‰«"
 	}
 	else
 	{
 		small_menu_flag = 1
-		ConfigComment = "áƒƒjƒ…[‘•ü‚ğ­‚È‚ß‚É‚µ‚Ü‚µ‚½â"
+		ConfigComment = "â‰ªãƒ¡ãƒ‹ãƒ¥ãƒ¼è£…é£¾ã‚’å°‘ãªã‚ã«ã—ã¾ã—ãŸâ‰«"
 	}
 	
 	OnConfigMenu
@@ -434,18 +434,18 @@ Menu_SmallMenuSelect
 
 
 
-//---- ®Œ`‚Ü‚í‚è
-//SSTPƒ}[ƒJ[‚Ì‰¡•æ“¾‚Æ‚©‚ß‚Ç‚¢@¨@‚µ‚È‚¢
+//---- æ•´å½¢ã¾ã‚ã‚Š
+//SSTPãƒãƒ¼ã‚«ãƒ¼ã®æ¨ªå¹…å–å¾—ã¨ã‹ã‚ã©ã„ã€€â†’ã€€ã—ãªã„
 
-//‚ ‚â‚è‚è‚·‚Ì—ƒƒjƒ…[@“I‚È
+//ã‚ã‚„ã‚Šã‚Šã™ã®ï¼ ãƒ¡ãƒ‹ãƒ¥ãƒ¼ã€€çš„ãª
 MenuItemFull
 {
 	_menutitle = _argv[0]
 	_menujump = _argv[1]
 	_menutitle = SHIORI3FW.MakeJustText( "%(_menutitle)" , 46 )
-	"\_a[%(_menujump)]%(š)%(_menutitle)\_a"
+	"\_a[%(_menujump)]%(â˜…)%(_menutitle)\_a"
 }
-//—ƒƒjƒ…[‰EŠñ‚¹
+//ï¼ ãƒ¡ãƒ‹ãƒ¥ãƒ¼å³å¯„ã›
 MenuItemFullR
 {
 	_menulabel = _argv[0]
@@ -456,15 +456,15 @@ MenuItemFullR
 		}
 	else
 		{
-		_menumarker = "%(š)"
+		_menumarker = "%(â˜…)"
 		}
 	_menutitle = ARRANGETEXT( "%(_menulabel)" , 46 , right )
 	_menuspace = REPLACE( "%(_menutitle)" , "%(_menulabel)" , '' )
 	"\_a[%(_menujump)]%(_menuspace)%(_menumarker)%(_menulabel)\_a"
 }
 
-//‚ ‚â‚è‚è‚·‚Ì—”¼•ªƒƒjƒ…[@“I‚È
-//ˆø”@‚OFƒ‰ƒxƒ‹@‚PFƒWƒƒƒ“ƒvæ–¼@‚QFš‚Â‚©‚í‚È‚¢@‚RF‚Æ‚Ô
+//ã‚ã‚„ã‚Šã‚Šã™ã®ï¼ åŠåˆ†ãƒ¡ãƒ‹ãƒ¥ãƒ¼ã€€çš„ãª
+//å¼•æ•°ã€€ï¼ï¼šãƒ©ãƒ™ãƒ«ã€€ï¼‘ï¼šã‚¸ãƒ£ãƒ³ãƒ—å…ˆåã€€ï¼’ï¼šâ˜…ã¤ã‹ã‚ãªã„ã€€ï¼“ï¼šã¨ã¶
 MenuItemHalf
 {
 	_menutitle = _argv[0]
@@ -493,20 +493,20 @@ MenuMark
 		}
 		elseif ( _f == '2' )
 		{
-			'@'
+			'ã€€'
 		}
 		else
 		{
-			š
+			â˜…
 		}
 	}
 	else
 	{
-		š
+		â˜…
 	}
 }
 
-//—”¼•ªƒƒjƒ…[‰EŠñ‚¹
+//ï¼ åŠåˆ†ãƒ¡ãƒ‹ãƒ¥ãƒ¼å³å¯„ã›
 MenuItemHalfR
 {
 	_menulabel = _argv[0]
@@ -527,10 +527,10 @@ MenuItemHalfR
 	}
 }
 
-//ƒ}[ƒJ[‚ğƒx[ƒXƒEƒFƒA‚É‚æ‚Á‚Ä”»’è@cc‚·‚é‚Ì‚â‚ß‚æ‚¤
-š
+//ãƒãƒ¼ã‚«ãƒ¼ã‚’ãƒ™ãƒ¼ã‚¹ã‚¦ã‚§ã‚¢ã«ã‚ˆã£ã¦åˆ¤å®šã€€â€¦â€¦ã™ã‚‹ã®ã‚„ã‚ã‚ˆã†
+â˜…
 {
-	'Ÿ'
+	'â—†'
 /*
 	case basewarenameex {
 		when "SSP" {
@@ -540,20 +540,20 @@ MenuItemHalfR
 			"\![*]"
 			}
 		others {
-			"E"
+			"ãƒ»"
 			}
 		}
 */
 }
 
-//ayawiki‚æ‚è
+//ayawikiã‚ˆã‚Š
 ARRANGETEXT
 {
  _sb=TOINT(_argv[1])
  _bytes=(GETSTRBYTES(_argv[0],0))
  _set = _argv[2]
     if _bytes < _sb {
-    // ”¼Šp‹ó”’‚Å–„‚ß‚é
+    // åŠè§’ç©ºç™½ã§åŸ‹ã‚ã‚‹
     _space=(_sb-_bytes)
     _val=_argv[0]
     _lp=1
@@ -569,7 +569,7 @@ ARRANGETEXT
     _val
     }
     elseif _bytes > _sb {
-    // ‰z‚¦‚Ä‚¢‚ê‚Îí‚é
+    // è¶Šãˆã¦ã„ã‚Œã°å‰Šã‚‹
     _leng=_sb
     _loop=0
     _text=_argv[0]

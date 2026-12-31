@@ -1,8 +1,9 @@
-charset,Shift_JIS
+charset,UTF-8
+readme.charset,UTF-8
 type,shell
-name,—â‚½‚­‚ÄAÃ‚©‚È
+name,å†·ãŸãã¦ã€é™ã‹ãª
 craftman,jill
-craftmanw,‚¶‚é
+craftmanw,ã˜ã‚‹
 craftmanurl,http://littlerainy.net/
 
 sakura.seriko.alignmenttodesktop,free
@@ -20,42 +21,42 @@ menu.sidebar.bitmap.filename,menu_sidebar.png
 
 
 
-sakura.bindoption.group,—m•,mustselect
-sakura.bindgroup300.name,—m•,ƒ€[ƒ“ƒzƒƒCƒgƒƒ“ƒs[ƒX
-sakura.bindgroup301.name,—m•,ƒTƒCƒŒƒ“ƒgƒuƒ‰ƒbƒNƒƒ“ƒs[ƒX
-sakura.bindgroup302.name,—m•,ƒVƒ“ƒvƒ‹ƒŒƒfƒBƒƒ“ƒs[ƒXÂ‡
-sakura.bindgroup303.name,—m•,ƒVƒ“ƒvƒ‹ƒŒƒfƒBƒƒ“ƒs[ƒX•
-sakura.bindgroup304.name,—m•,ƒtƒHƒŒƒXƒgƒI[ƒo[ƒƒ“ƒs
-sakura.bindgroup305.name,—m•,ƒXƒ^[ƒ‰ƒCƒgƒI[ƒo[ƒƒ“ƒs
-sakura.bindgroup306.name,—m•,ƒtƒŠƒ‹ƒƒ“ƒOƒƒCƒh
+sakura.bindoption.group,æ´‹æœ,mustselect
+sakura.bindgroup300.name,æ´‹æœ,ãƒ ãƒ¼ãƒ³ãƒ›ãƒ¯ã‚¤ãƒˆãƒ¯ãƒ³ãƒ”ãƒ¼ã‚¹
+sakura.bindgroup301.name,æ´‹æœ,ã‚µã‚¤ãƒ¬ãƒ³ãƒˆãƒ–ãƒ©ãƒƒã‚¯ãƒ¯ãƒ³ãƒ”ãƒ¼ã‚¹
+sakura.bindgroup302.name,æ´‹æœ,ã‚·ãƒ³ãƒ—ãƒ«ãƒ¬ãƒ‡ã‚£ãƒ¯ãƒ³ãƒ”ãƒ¼ã‚¹é’ç´«
+sakura.bindgroup303.name,æ´‹æœ,ã‚·ãƒ³ãƒ—ãƒ«ãƒ¬ãƒ‡ã‚£ãƒ¯ãƒ³ãƒ”ãƒ¼ã‚¹é»’
+sakura.bindgroup304.name,æ´‹æœ,ãƒ•ã‚©ãƒ¬ã‚¹ãƒˆã‚ªãƒ¼ãƒãƒ¼ãƒ¯ãƒ³ãƒ”
+sakura.bindgroup305.name,æ´‹æœ,ã‚¹ã‚¿ãƒ¼ãƒ©ã‚¤ãƒˆã‚ªãƒ¼ãƒãƒ¼ãƒ¯ãƒ³ãƒ”
+sakura.bindgroup306.name,æ´‹æœ,ãƒ•ãƒªãƒ«ãƒ­ãƒ³ã‚°ãƒ¡ã‚¤ãƒ‰
 sakura.bindgroup305.default,1
 
-sakura.bindoption.group,”¯ƒAƒ^ƒbƒ`ƒƒ“ƒg,mustselect
-sakura.bindgroup350.name,”¯ƒAƒ^ƒbƒ`ƒƒ“ƒg,”¯’Ç‰Á
+sakura.bindoption.group,é«ªã‚¢ã‚¿ãƒƒãƒãƒ¡ãƒ³ãƒˆ,mustselect
+sakura.bindgroup350.name,é«ªã‚¢ã‚¿ãƒƒãƒãƒ¡ãƒ³ãƒˆ,é«ªè¿½åŠ 
 sakura.bindgroup350.default,1
  
-sakura.bindoption.group,ƒJƒ`ƒ…[ƒVƒƒ
-sakura.bindgroup480.name,ƒJƒ`ƒ…[ƒVƒƒ,ƒƒCƒhƒJƒ`ƒ…[ƒVƒƒ
-sakura.bindgroup481.name,ƒJƒ`ƒ…[ƒVƒƒ,•‚¢×ƒŠƒ{ƒ“ƒJƒ`ƒ…[ƒVƒƒ
-sakura.bindgroup482.name,ƒJƒ`ƒ…[ƒVƒƒ,—Î‚Ì×ƒŠƒ{ƒ“ƒJƒ`ƒ…[ƒVƒƒ
-sakura.bindgroup483.name,ƒJƒ`ƒ…[ƒVƒƒ,Â‚Ì×ƒŠƒ{ƒ“ƒJƒ`ƒ…[ƒVƒƒ
+sakura.bindoption.group,ã‚«ãƒãƒ¥ãƒ¼ã‚·ãƒ£
+sakura.bindgroup480.name,ã‚«ãƒãƒ¥ãƒ¼ã‚·ãƒ£,ãƒ¡ã‚¤ãƒ‰ã‚«ãƒãƒ¥ãƒ¼ã‚·ãƒ£
+sakura.bindgroup481.name,ã‚«ãƒãƒ¥ãƒ¼ã‚·ãƒ£,é»’ã„ç´°ãƒªãƒœãƒ³ã‚«ãƒãƒ¥ãƒ¼ã‚·ãƒ£
+sakura.bindgroup482.name,ã‚«ãƒãƒ¥ãƒ¼ã‚·ãƒ£,ç·‘ã®ç´°ãƒªãƒœãƒ³ã‚«ãƒãƒ¥ãƒ¼ã‚·ãƒ£
+sakura.bindgroup483.name,ã‚«ãƒãƒ¥ãƒ¼ã‚·ãƒ£,é’ã®ç´°ãƒªãƒœãƒ³ã‚«ãƒãƒ¥ãƒ¼ã‚·ãƒ£
 sakura.bindgroup483.default,1
 
-sakura.bindoption.group,Œã‚ëƒŠƒ{ƒ“
-sakura.bindgroup260.name,ƒŠƒ{ƒ“,”’‚¢Œã‚ëƒŠƒ{ƒ“
-sakura.bindgroup261.name,ƒŠƒ{ƒ“,•‚¢Œã‚ëƒŠƒ{ƒ“
-sakura.bindgroup262.name,ƒŠƒ{ƒ“,ƒx[ƒWƒ…‚ÌŒã‚ëƒŠƒ{ƒ“
+sakura.bindoption.group,å¾Œã‚ãƒªãƒœãƒ³
+sakura.bindgroup260.name,ãƒªãƒœãƒ³,ç™½ã„å¾Œã‚ãƒªãƒœãƒ³
+sakura.bindgroup261.name,ãƒªãƒœãƒ³,é»’ã„å¾Œã‚ãƒªãƒœãƒ³
+sakura.bindgroup262.name,ãƒªãƒœãƒ³,ãƒ™ãƒ¼ã‚¸ãƒ¥ã®å¾Œã‚ãƒªãƒœãƒ³
 
-sakura.bindoption.group,‘OƒŠƒ{ƒ“
-sakura.bindgroup470.name,‘OƒŠƒ{ƒ“,•‚¢ƒŠƒ{ƒ“
-sakura.bindgroup471.name,‘OƒŠƒ{ƒ“,—Î‚ÌƒŠƒ{ƒ“
-sakura.bindgroup472.name,‘OƒŠƒ{ƒ“,Â‚¢ƒŠƒ{ƒ“
+sakura.bindoption.group,å‰ãƒªãƒœãƒ³
+sakura.bindgroup470.name,å‰ãƒªãƒœãƒ³,é»’ã„ãƒªãƒœãƒ³
+sakura.bindgroup471.name,å‰ãƒªãƒœãƒ³,ç·‘ã®ãƒªãƒœãƒ³
+sakura.bindgroup472.name,å‰ãƒªãƒœãƒ³,é’ã„ãƒªãƒœãƒ³
 
-sakura.bindoption.group,ŒC‰º
-sakura.bindgroup280.name,ŒC‰º,”’‚¢–³’n
-sakura.bindgroup281.name,ŒC‰º,•‚¢–³’n
-sakura.bindgroup282.name,ŒC‰º,”’‚¢ƒtƒŠƒ‹
-sakura.bindgroup283.name,ŒC‰º,•‚¢ƒtƒŠƒ‹
+sakura.bindoption.group,é´ä¸‹
+sakura.bindgroup280.name,é´ä¸‹,ç™½ã„ç„¡åœ°
+sakura.bindgroup281.name,é´ä¸‹,é»’ã„ç„¡åœ°
+sakura.bindgroup282.name,é´ä¸‹,ç™½ã„ãƒ•ãƒªãƒ«
+sakura.bindgroup283.name,é´ä¸‹,é»’ã„ãƒ•ãƒªãƒ«
 sakura.bindgroup281.default,1
 
 

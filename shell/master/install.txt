@@ -1,5 +1,5 @@
-charset,Shift_JIS
-name,—â‚½‚­‚ÄAÃ‚©‚È
+charset,UTF-8
+name,å†·ãŸãã¦ã€é™ã‹ãª
 type,shell
 directory,JtoFree000rim
 

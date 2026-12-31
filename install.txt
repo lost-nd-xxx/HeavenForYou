@@ -1,4 +1,4 @@
-charset, Shift_JIS
+charset, UTF-8
 type,ghost
-name,‚ ‚È‚½‚Ì‚½‚ß‚Ìƒƒ“ƒ‹[ƒ€
+name,ã‚ãªãŸã®ãŸã‚ã®ãƒ¯ãƒ³ãƒ«ãƒ¼ãƒ 
 directory,HeavenForYou

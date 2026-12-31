@@ -1,12 +1,13 @@
-charset,Shift_JIS
-name,‚ ‚È‚½‚Ì‚½‚ß‚Ìƒƒ“ƒ‹[ƒ€
+charset,UTF-8
+readme.charset,UTF-8
+name,ã‚ãªãŸã®ãŸã‚ã®ãƒ¯ãƒ³ãƒ«ãƒ¼ãƒ 
 type,ghost
-sakura.name,‚é‚·‚Î‚ñ
-kero.name,‚Ø‚ñ‚Ø‚ñ‚®‚³
+sakura.name,ã‚‹ã™ã°ã‚“
+kero.name,ãºã‚“ãºã‚“ãã•
 sstp.allowunspecifiedsend,0
 icon,rusuban.ico
 shiori,yaya.dll
 craftman,lost_nd_xxx
-craftmanw,‚ë‚·‚¦‚ñ
+craftmanw,ã‚ã™ãˆã‚“
 craftmanurl,https://lnx.flop.jp/
 homeurl,https://lnx.flop.jp/ukgk/ghost/heaven/
