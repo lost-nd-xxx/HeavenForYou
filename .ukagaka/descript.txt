@@ -1,0 +1,12 @@
+//meta info
+type,ghost
+name,あなたのためのワンルーム
+uuid,lzPOy9PjfZlWifRjZec4Og==
+sakura.name,るすばん
+kero.name,ぺんぺんぐさ
+has_terms,0
+craftman,ろすえん
+craftmanurl,https://lnx.flop.jp/
+homeurl,https://raw.githubusercontent.com/lost-nd-xxx/HeavenForYou/main/
+languages,Japanese
+tags,original
